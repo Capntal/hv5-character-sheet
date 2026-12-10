@@ -1,0 +1,31 @@
+:root {
+  /* Palette — dark gothic theme */
+  --bg: #1a1612;
+  --surface: #221e18;
+  --surface-alt: #2a241d;
+  --border: #3d3529;
+  --text: #e8dfc8;
+  --text-muted: #8a7d6a;
+  --input-bg: #15120f;
+  --accent: #b5470d; /* Hunter orange-red */
+
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Segoe UI', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+}
+
+#root {
+  min-height: 100vh;
+}

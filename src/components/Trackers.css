@@ -1,0 +1,97 @@
+.trackers-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.track-label {
+  min-width: 90px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.track-boxes {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.track-box {
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--border);
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 0;
+  background: transparent;
+  transition: background 0.12s;
+}
+
+.track-box--empty {
+  background: transparent;
+}
+
+.track-box--sup {
+  background: #d4a017;
+  border-color: #d4a017;
+}
+
+.track-box--agg {
+  background: #c0392b;
+  border-color: #c0392b;
+}
+
+.track-box--despair {
+  background: #6c3483;
+  border-color: #6c3483;
+}
+
+.track-box--conviction {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.track-legend {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+}
+
+.legend-sup { color: #d4a017; }
+.legend-agg { color: #c0392b; }
+
+.xp-block {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 0.25rem;
+}
+
+.xp-field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.xp-input {
+  width: 70px;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+  padding: 4px 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.xp-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}

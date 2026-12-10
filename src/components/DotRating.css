@@ -1,0 +1,28 @@
+.dot-rating {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.15s;
+}
+
+.dot:disabled {
+  cursor: default;
+}
+
+.dot--filled {
+  background: var(--accent);
+}
+
+.dot:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--accent) 60%, transparent);
+}

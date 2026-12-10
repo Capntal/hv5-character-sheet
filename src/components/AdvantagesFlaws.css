@@ -1,0 +1,26 @@
+.adv-flaw-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.adv-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.35rem;
+}
+
+.adv-name {
+  flex: 1.5;
+}
+
+.adv-notes {
+  flex: 2;
+}
+
+@media (max-width: 700px) {
+  .adv-flaw-grid {
+    grid-template-columns: 1fr;
+  }
+}

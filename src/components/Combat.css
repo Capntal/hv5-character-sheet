@@ -1,0 +1,36 @@
+.weapon-table {
+  display: grid;
+  gap: 4px;
+}
+
+.weapon-header,
+.weapon-row {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr 1fr 1fr 2fr auto;
+  gap: 6px;
+  align-items: center;
+}
+
+.weapon-header {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 4px;
+  margin-bottom: 2px;
+}
+
+.weapon-row input {
+  width: 100%;
+}
+
+@media (max-width: 700px) {
+  .weapon-header {
+    display: none;
+  }
+
+  .weapon-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
