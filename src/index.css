@@ -1,5 +1,5 @@
 :root {
-  /* Palette — dark gothic theme */
+  /* Dark gothic theme */
   --bg: #1a1612;
   --surface: #221e18;
   --surface-alt: #2a241d;
@@ -7,7 +7,7 @@
   --text: #e8dfc8;
   --text-muted: #8a7d6a;
   --input-bg: #15120f;
-  --accent: #b5470d; /* Hunter orange-red */
+  --accent: #b5470d;
 
   --font-display: 'Georgia', 'Times New Roman', serif;
   --font-body: 'Segoe UI', system-ui, sans-serif;

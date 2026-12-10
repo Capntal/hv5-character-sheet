@@ -1,6 +1,4 @@
 import { useCharacterStore } from '../store/characterStore';
-import type { DotRating } from '../types/character';
-import { DotRating as DotRatingWidget } from './DotRating';
 import './EdgePerks.css';
 
 export function EdgePerks() {

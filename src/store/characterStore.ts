@@ -315,7 +315,7 @@ export const useCharacterStore = create<CharacterStore>()(
             ...current,
             advantages: [
               ...current.advantages,
-              { id: crypto.randomUUID(), name: '', rating: 0, notes: '' },
+              { id: crypto.randomUUID(), name: '', rating: 0 as DotRating, notes: '' },
             ],
           };
           return {
