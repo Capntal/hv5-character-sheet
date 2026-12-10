@@ -1,73 +1,55 @@
-# React + TypeScript + Vite
+# Hunter: the Reckoning Character Sheet
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive digital character sheet for Hunter: The Reckoning 5th Edition. The app keeps character creation and play tracking together in one focused, responsive web interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Editable identity fields, including name, concept, chronicle, cell, drive, creed, ambition, and desire
+- Clickable Physical, Social, and Mental attribute ratings
+- Clickable skill ratings with editable specialities
+- Edges and perks, advantages and flaws, and a weapons and combat table
+- Health and Willpower trackers with superficial and aggravated damage states
+- Despair, Conviction, and experience tracking
+- Session notes and character reset controls
+- Multiple saved characters in browser local storage
+- Character switching, creation, duplication, and deletion
+- JSON export for the active character or every saved character
 
-## React Compiler
+## Local Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Requirements
 
-## Expanding the ESLint configuration
+- Node.js
+- npm
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Run the app
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Vite prints the local development URL, normally `http://localhost:5173/`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Build for production
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
+npm run preview
 ```
+
+## Saving and Exporting
+
+Character changes are saved automatically in the browser's local storage. Use the saved-character selector in the sheet header to switch between characters.
+
+The header provides two JSON export options:
+
+- **Export Active** downloads the selected character.
+- **Export All** downloads every saved character in one JSON file.
+
+## Technology
+
+- React
+- TypeScript
+- Vite
+- Zustand
